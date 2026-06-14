@@ -3,19 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AKAR İNŞAAT — Satılık ve kiralık arsa. Sahibinden ilanlarımız ile güvenilir emlak fırsatları.">
-  <title>Emlak — Satılık & Kiralık Arsa | AKAR İNŞAAT</title>
+  <meta name="description" content="AKAR İNŞAAT Emlak — Pek yakında sizlerle olacağız. Kaliteli gayrimenkul fırsatları için bizi takip edin.">
+  <title>AKAR İNŞAAT | Emlak — Pek Yakında</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .coming-soon {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6rem 1.5rem;
+      margin-top: 60px;
+    }
+
+    .coming-soon-icon {
+      font-size: 5rem;
+      margin-bottom: 2rem;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    .coming-soon h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .coming-soon p {
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+      max-width: 500px;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .coming-soon .btn {
+      margin-top: 1rem;
+    }
+  </style>
 </head>
 <body>
   <header class="header">
     <nav class="nav container">
       <a href="index.html" class="logo">AKAR <span>İNŞAAT</span></a>
       <ul class="nav-links">
-        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="index.html#anasayfa">Ana Sayfa</a></li>
         <li><a href="index.html#hakkimizda">Hakkımızda</a></li>
         <li><a href="index.html#urunler">Ürünler</a></li>
         <li><a href="index.html#markalar">Markalar</a></li>
@@ -29,51 +73,13 @@
   </header>
 
   <main>
-    <section class="emlak-hero">
-      <div class="hero-bg"></div>
-      <div class="container">
-        <p class="hero-badge">Emlak — Satılık & Kiralık</p>
-        <h1 class="emlak-hero-title">Satılık & Kiralık Arsa</h1>
-        <p class="hero-tagline">AKAR İNŞAAT olarak sahibi olduğumuz arsalarımızı güvenle sunuyoruz. Detaylar ve iletişim için Sahibinden ilanlarımıza göz atın.</p>
-      </div>
-    </section>
-
-    <section class="emlak-listing reveal">
-      <div class="container">
-        <div class="emlak-card">
-          <div class="emlak-card-image">
-            <!-- Arsa fotoğrafınızı buraya ekleyebilirsiniz: <img src="arsa-foto.jpg" alt="Satılık arsa"> -->
-            <div class="emlak-card-placeholder" aria-hidden="true">
-              <span>🏞️</span>
-              <span>Arsa görseli</span>
-            </div>
-          </div>
-          <div class="emlak-card-body">
-            <span class="emlak-type-badge emlak-type--kiralik">Kiralık</span>
-            <h2>Kiralık Arsa</h2>
-            <p class="emlak-card-desc">İnşaat ve yapı malzemeleri alanında hizmet veren AKAR İNŞAAT olarak, sahibi olduğumuz arsayı kiralamak isteyenlere sunuyoruz.</p>
-            <ul class="emlak-features">
-              <!-- Aşağıdaki bilgileri kendi arsanıza göre düzenleyin -->
-              <li><strong>Konum:</strong> <span id="emlak-konum">[İl / İlçe / Mahalle]</span></li>
-              <li><strong>Alan:</strong> <span id="emlak-alan">[m²]</span></li>
-              <li><strong>İmar durumu:</strong> <span id="emlak-imar">[Örn. İmar var / Parsel]</span></li>
-              <li><strong>Fiyat ve detay:</strong> Sahibinden ilanında</li>
-            </ul>
-            <!-- Sahibinden ilanınızı yayınladıktan sonra aşağıdaki href'i kendi ilan linkinizle değiştirin -->
-            <a href="https://www.sahibinden.com/" id="emlak-sahibinden-link" class="btn btn-primary btn-emlak-cta" target="_blank" rel="noopener noreferrer">
-              İlanı Sahibinden'de İncele
-            </a>
-            <p class="emlak-note">İlan detayları, fotoğraflar ve iletişim bilgileri için yukarıdaki butona tıklayarak Sahibinden sayfamıza gidebilirsiniz.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="emlak-cta reveal">
-      <div class="container">
-        <p class="section-desc">İnşaat malzemesi ihtiyacınız için de bizi arayabilirsiniz.</p>
-        <a href="index.html#iletisim" class="btn btn-outline">İletişime Geçin</a>
-      </div>
+    <section class="coming-soon">
+      <div class="coming-soon-icon">🏠</div>
+      <h1>Emlak Bölümü</h1>
+      <p>Pek yakında sizlerle birlikte olacağız! Kaliteli gayrimenkul fırsatları ve özel teklifler için bizi takip edin.</p>
+      <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: 0;">En kısa sürede yeni özellikler ile hizmetinizde olacağız.</p>
+      <a href="index.html" class="btn btn-primary">Ana Sayfaya Dön</a>
+      <a href="index.html#iletisim" class="btn btn-outline">İletişim</a>
     </section>
   </main>
 
